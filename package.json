@@ -1,0 +1,22 @@
+{
+  "name": "scale-pixel-images",
+  "version": "1.0.0",
+  "description": "Scale pixel art images using Nearest Neighbor interpolation",
+  "main": "dist/scale.js",
+  "scripts": {
+    "scale": "ts-node src/scale.ts",
+    "build": "tsc",
+    "start": "node dist/scale.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}
